@@ -17,4 +17,8 @@ export class Navbar {
     { label: 'Autres atouts', href: '#autres-competences' },
     { label: 'Contact', href: '#contact' },
   ];
+
+  close() {
+    this.open = false;
+  }
 }
